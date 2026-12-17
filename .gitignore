@@ -1,0 +1,11 @@
+# Share only reviewed files. Keep local state, images, logs and dependencies out.
+*
+!/.gitignore
+!/SKILL.md
+!/README.md
+!/package.json
+!/package-lock.json
+!/scripts/
+!/scripts/preview.cjs
+!/tests/
+!/tests/preview.test.cjs
